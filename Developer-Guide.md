@@ -10,4 +10,5 @@ Adding new models to the library will involve these steps:
 
 * Addition of a ModelInfoAdapter, an implementation of [ModelInfoAdapter](https://github.com/Flipkart/spark-transformers/blob/master/adapters/src/main/java/com/flipkart/fdp/ml/adapter/ModelInfoAdapter.java) eg [LogisticRegressionModelInfoAdapter](https://github.com/Flipkart/spark-transformers/blob/master/adapters/src/main/java/com/flipkart/fdp/ml/adapter/LogisticRegressionModelInfoAdapter.java)
 
+*  Update the registry in [ModelInfoAdapterFactory](https://github.com/flipkart-incubator/spark-transformers/blob/master/adapters/src/main/java/com/flipkart/fdp/ml/ModelInfoAdapterFactory.java)
 * Addition of a bridge test, eg [LogisticRegressionBridgeTest](https://github.com/Flipkart/spark-transformers/blob/master/adapters/src/test/java/com/flipkart/fdp/ml/adapter/LogisticRegressionBridgeTest.java)
