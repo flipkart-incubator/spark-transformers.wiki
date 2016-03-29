@@ -35,7 +35,10 @@ import com.flipkart.fdp.ml.export.ModelExporter
 val exportedModel = ModelExporter.export(lrModel, training)
 
 //save exportedModel somewhere
-
+import java.io._
+val bos = new BufferedOutputStream(new FileOutputStream("/tmp/ExportedLRModel"))
+Stream.continually(bos.write(exportedModel))
+bos.close()
 ```
 
 ## Import and predict in java.
