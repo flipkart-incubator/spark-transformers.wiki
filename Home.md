@@ -10,7 +10,7 @@ Goal of this library is to :
 ## Add jar to classpath
 http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
 ```
-./bin/spark-shell --master local --jars adapters-V1.0-SNAPSHOT.jar
+./bin/spark-shell --master local --jars adapters-V1.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
 ## Train, export in spark. 
