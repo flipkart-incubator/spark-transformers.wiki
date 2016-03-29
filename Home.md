@@ -87,8 +87,5 @@ public class ImportTest {
 
 ```
 
-For detailed usage see unit tests. 
-https://github.com/flipkart-incubator/spark-transformers/blob/master/adapters/src/test/java/com/flipkart/fdp/ml/adapter/BucketizerBridgeTest.java
-
 ## Getting help
 For help regarding usage, drop an email to fdp-ml-dev@flipkart.com
