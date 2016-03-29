@@ -15,7 +15,6 @@ http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
 
 ## Train, export in spark. 
 ```
-val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 
 import org.apache.spark.ml.classification.LogisticRegression
 
