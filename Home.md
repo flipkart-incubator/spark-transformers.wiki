@@ -48,7 +48,7 @@ public class ImportTest {
     @Test
     public void testImport() throws IOException {
         //read back saved model
-        Path path = Paths.get("src/test/resources/ExportedLRModel.txt");
+        Path path = Paths.get("/tmp/ExportedLRModel");
         byte[] exportedModel = Files.readAllBytes(path);
 
         //Import and get Transformer
