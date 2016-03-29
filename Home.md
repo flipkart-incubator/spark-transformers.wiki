@@ -6,6 +6,14 @@ Goal of this library is to :
 * Provide a way to do model predictions in java ecosystem.
 
 #Usage
+
+## Add jar to classpath
+http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
+```
+./bin/spark-shell --master local[4] --jars adapters-V1.0-SNAPSHOT.jar
+```
+
+## Train, export in spark. Import and predict in java.
 ```
 //Train model in spark
 LogisticRegressionModel lrmodel = new LogisticRegressionWithSGD().run(data.rdd());
