@@ -13,20 +13,41 @@ http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
 ./bin/spark-shell --master local --jars adapters-V1.0-SNAPSHOT.jar
 ```
 
-## Train, export in spark. Import and predict in java.
+## Train, export in spark. 
 ```
-//Train model in spark
-LogisticRegressionModel lrmodel = new LogisticRegressionWithSGD().run(data.rdd());
+val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 
-//Export this model
-byte[] exportedModel = ModelExporter.export(lrmodel, null);
+import org.apache.spark.ml.classification.LogisticRegression
 
+// Load training data
+val training = sqlCtx.read.format("libsvm").load("data/mllib/sample_libsvm_data.txt")
+
+val lr = new LogisticRegression().setMaxIter(10).setRegParam(0.3).setElasticNetParam(0.8)
+
+// Fit the model
+val lrModel = lr.fit(training)
+
+// Print the coefficients and intercept for logistic regression
+println(s"Coefficients: ${lrModel.coefficients} Intercept: ${lrModel.intercept}")
+
+import com.flipkart.fdp.ml.export.ModelExporter
+
+//Export the trained model
+val exportedModel = ModelExporter.export(lrModel, training)
+
+//save exportedModel somewhere
+
+```
+
+## Import and predict in java.
+```
 //Import and get Transformer
 Transformer transformer = ModelImporter.importAndGetTransformer(exportedModel);
 
 //predict
 double predicted = (double) transformer.transform(new Double[] {0.3, 0.5. 0.6});
 ```
+
 For detailed usage see unit tests. 
 https://github.com/flipkart-incubator/spark-transformers/blob/master/adapters/src/test/java/com/flipkart/fdp/ml/adapter/BucketizerBridgeTest.java
 
