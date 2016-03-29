@@ -20,7 +20,7 @@ val sqlContext = new org.apache.spark.sql.SQLContext(sc)
 import org.apache.spark.ml.classification.LogisticRegression
 
 // Load training data
-val training = sqlCtx.read.format("libsvm").load("data/mllib/sample_libsvm_data.txt")
+val training = sqlContext.read.format("libsvm").load("data/mllib/sample_libsvm_data.txt")
 
 val lr = new LogisticRegression().setMaxIter(10).setRegParam(0.3).setElasticNetParam(0.8)
 
