@@ -1,9 +1,9 @@
 # Spark-Transformers
-Library for exporting spark models in Java ecosystem.
+Library for exporting apache spark models in Java ecosystem.
 
 Goal of this library is to :
-* Provide a way to export Spark models/transformations into a custom format which can be imported back into a java object.
-* Provide a way to do model predictions in java ecosystem.
+* Provide a way to export apache spark models/transformations into a custom format which can be imported back into a java object.
+* Provide a way to do model predictions in java ecosystem same as it is in apache spark.
 
 #Usage
 
