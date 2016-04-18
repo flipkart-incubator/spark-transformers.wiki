@@ -1,1 +1,1 @@
-Tags: spark, apache spark, export spark model, mllib, predict in java,
+Tags: spark, apache spark, export spark model, export mllib model, predict in java, predict mllib model in java, export pipeline
