@@ -1,1 +1,0 @@
-![](https://github.com/flipkart-incubator/spark-transformers/blob/master/spark-transformers-logo.png)
