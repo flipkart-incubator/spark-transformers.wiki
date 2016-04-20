@@ -10,7 +10,7 @@ Goal of this library is to :
 ## Add jar to classpath
 http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
 ```
-./bin/spark-shell --master local --jars adapters-V1.0-SNAPSHOT-jar-with-dependencies.jar
+./bin/spark-shell --master local --packages "com.flipkart.fdp.ml:adapters:0.1"
 ```
 
 ## Train, export in spark. 
@@ -68,6 +68,15 @@ scala> bos.close()
 ```
 
 ## Import and predict in java.
+Add maven dependency
+```
+<dependency>
+  <groupId>com.flipkart.fdp.ml</groupId>
+  <artifactId>models-info</artifactId>
+  <version>0.1</version>
+  <type>pom</type>
+</dependency>
+```
 ```
 public class ImportTest {
 
