@@ -1,8 +1,6 @@
-
 * LogisticRegressionModel
 * DecisionTreeModel
 * RandomForestModel
-
 * StringIndexer
 * HashingTF
 * OneHotEncoder
@@ -12,5 +10,4 @@
 * MinMaxScaler
 * Bucketizer
 * VectorAssembler
-
 * Pipeline using any of supported models
