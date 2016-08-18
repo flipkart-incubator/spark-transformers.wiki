@@ -12,3 +12,11 @@ Adding new models to the library will involve these steps:
 
 *  Update the registry in [ModelInfoAdapterFactory](https://github.com/flipkart-incubator/spark-transformers/blob/master/adapters/src/main/java/com/flipkart/fdp/ml/ModelInfoAdapterFactory.java)
 * Addition of a bridge test, eg [LogisticRegressionBridgeTest](https://github.com/Flipkart/spark-transformers/blob/master/adapters/src/test/java/com/flipkart/fdp/ml/adapter/LogisticRegressionBridgeTest.java)
+
+###Build and release
+use profile scala-2.11 for 2.11 compatible builds
+mvn -Pscala-2.11 deploy (this profile is the default being used if none is specified)
+
+use profile scala-2.10 for 2.10 compatible builds
+mvn -Pscala-2.10 deploy
+
