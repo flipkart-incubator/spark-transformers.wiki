@@ -10,7 +10,7 @@ Goal of this library is to :
 ## Add jar to classpath
 http://spark.apache.org/docs/latest/programming-guide.html#using-the-shell
 ```
-./bin/spark-shell --master local --packages "com.flipkart.fdp.ml:adapters:0.1"
+./bin/spark-shell --master local --packages "com.flipkart.fdp.ml:adapters-1.6:0.2.2"
 ```
 
 ## Train, export in spark. 
@@ -73,7 +73,7 @@ Add maven dependency
 <dependency>
   <groupId>com.flipkart.fdp.ml</groupId>
   <artifactId>models-info</artifactId>
-  <version>0.1</version>
+  <version>0.2.2</version>
   <type>pom</type>
 </dependency>
 ```
