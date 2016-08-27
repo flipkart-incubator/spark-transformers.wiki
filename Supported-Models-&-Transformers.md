@@ -1,4 +1,4 @@
-Apache Mllib
+Spark Mllib
 * LogisticRegressionModel
 * DecisionTreeModel
 * RandomForestModel
