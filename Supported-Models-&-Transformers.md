@@ -2,6 +2,7 @@ Spark Mllib
 * LogisticRegressionModel
 * DecisionTreeModel
 * RandomForestModel
+* GradientBoostedTreesModel
 * StringIndexer
 * HashingTF
 * OneHotEncoder
